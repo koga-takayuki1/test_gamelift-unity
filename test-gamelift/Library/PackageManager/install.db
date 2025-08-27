@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "packages": {
+    "com.amazonaws.gamelift": {
+      "tarball": {
+        "hash": "adf4680174ce",
+        "mtime": 1748430580000,
+        "size": 3322393,
+        "localPath": "/Users/koga-takayuki/Downloads/amazon-gamelift-plugin-unity-release-3.1.0/com.amazonaws.gamelift-3.1.0.tgz"
+      }
+    }
+  }
+}
