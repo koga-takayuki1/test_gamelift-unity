@@ -1,5 +1,13 @@
 {
   "dependencies": {
+    "com.amazonaws.gamelift": {
+      "version": "file:/Users/koga-takayuki/Downloads/amazon-gamelift-plugin-unity-release-3.1.0/com.amazonaws.gamelift-3.1.0.tgz",
+      "depth": 0,
+      "source": "local-tarball",
+      "dependencies": {
+        "com.unity.nuget.newtonsoft-json": "2.0.0"
+      }
+    },
     "com.unity.collab-proxy": {
       "version": "2.9.2",
       "depth": 0,
@@ -55,6 +63,13 @@
     },
     "com.unity.ide.vscode": {
       "version": "1.2.5",
+      "depth": 1,
+      "source": "registry",
+      "dependencies": {},
+      "url": "https://packages.unity.com"
+    },
+    "com.unity.nuget.newtonsoft-json": {
+      "version": "3.2.1",
       "depth": 1,
       "source": "registry",
       "dependencies": {},
